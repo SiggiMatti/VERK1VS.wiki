@@ -1,1 +1,3 @@
-Welcome to the VERK1VS wiki!
+Þetta er wiki með miðannarverkefninu mínu, þú getur séð verkefnin hér fyrir neðan með því að smella á þau.
+
+* [Verkefni 3.1 - Arduino Hulstur](https://github.com/SiggiMatti/VERK1VS/wiki/Verkefni-3.1-Arduino-hulstur)
