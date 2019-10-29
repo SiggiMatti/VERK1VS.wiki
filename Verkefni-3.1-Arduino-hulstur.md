@@ -8,11 +8,14 @@ Helstu vandamál og áskoranir sem ég þurfti að leysa var að mæla allt svo 
 Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit ég mundi nota til að hanna kassan því að ég notaði bara Tinkercad fyrir allar mælingar sem er mjög þæginlegt og Tinkercad hefur líka Arduino sem að maður getur borið kassann  manns saman við sem að hjálpaði mér mjög mikið. Að finna forrit var létt en þegar það kom að mæla allt og passa að allt passaði þá varð það aðeins erfiðara en það var sagt okkur allar mælingar sem við þurftum að vita svo ég þurfti bara að vinna út frá þeim sem að tók samt dágóðan tíma.
 ## Mælingar Arduino kassans
 ### Mæling Arduino Kassans
+* 73.42 mm á lengd
+* 62.44 mm á breidd
+* 23.04 mm á hæð
 ![hallo](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling_kassa.PNG?raw=true)
 ### Mæling loks Arduino kassans
-* 70.94cm á lengd
-* 57.7cm á breidd
-* 2cm á hæð
+* 70.94 mm á lengd
+* 57.7 mm á breidd
+* 2 mm á hæð
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
 ### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
