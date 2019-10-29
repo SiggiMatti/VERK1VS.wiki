@@ -11,11 +11,13 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 * 73.42 mm á lengd
 * 62.44 mm á breidd
 * 23.04 mm á hæð
+
 ![hallo](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling_kassa.PNG?raw=true)
 ### Mæling loks Arduino kassans
 * 70.94 mm á lengd
 * 57.7 mm á breidd
 * 2 mm á hæð
+
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
 ### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
