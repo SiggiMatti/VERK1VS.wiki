@@ -10,6 +10,9 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 ### Mæling Arduino Kassans
 ![hallo](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling_kassa.PNG?raw=true)
 ### Mæling loks Arduino kassans
+* 70.94cm á lengd
+* 57.7cm á breidd
+* 2cm á hæð
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
 ### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
