@@ -14,5 +14,4 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 ### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
 
-** Linkur til að downloada Arduino kassanum **
-(https://www.tinkercad.com/things/jMNUrGOl5vx-cool-kieran-habbi)
+**Linkur til að niðurhala Arduino kassanum:** https://www.tinkercad.com/things/jMNUrGOl5vx-cool-kieran-habbi
