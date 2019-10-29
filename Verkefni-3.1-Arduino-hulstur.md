@@ -1,8 +1,5 @@
 Í þessari skýrslu ætla ég að segja smá frá hönnunninni minni og allt ferlið sem að felst í því að hanna eitthvað fyrir 3D prentara í fyrsta skipti. Allar mælingar á kassanum eru neðst á síðunni.
 
-**Linkur til að niðurhala Arduino kassanum mínum**
-https://github.com/SiggiMatti/VERK1VS/blob/master/Cool%20Kieran-Habbi%20(3).stl
-
 ### Tilgangur og Hönnun
 Tilgangur þessar Arduino kassa er að hafa Arduinoinn minn á einhverjum öðrum og öruggari stað heldur en að vera á borðinu allan tímann sem að eykur líkur á slysi. Þegar að ég var að hanna notkun kassans langaði mér að það væri ekki of flókið að loka og opna kassann og að það er ekki of flókið að láta Arduinoinn inn í kassann. Ég á Rasperry Pi sem að maður rennur bara lokinu ofan á kassann en þar fékk ég hugmyndina fyrir lokið á Arduino kassanum mínum því get ég léttilega dregið lokið út og inn aftur. 
 ### Áskoranirnar við að hanna kassann
@@ -16,3 +13,6 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
 ### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
+
+**Linkur til að niðurhala Arduino kassanum mínum**
+https://github.com/SiggiMatti/VERK1VS/blob/master/Cool%20Kieran-Habbi%20(3).stl
