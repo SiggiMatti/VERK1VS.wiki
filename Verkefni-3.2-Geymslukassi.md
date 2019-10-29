@@ -1,0 +1,4 @@
+## Tilgangur og notkun
+Tilgangur verkefnisins er til að geyma arduinoið mitt á öðrum stað heldur en kassinn sem að við hönnuðum í Tinkercad og er eiginlega alveg eins og verkefni 3.1 nema núna hönnum við kassann í tvívídd í forritinu Inkscape. Notkun kassans er allt öðruvísi en þrívíddar hönnunin því við ætluðum að nota aðeins öðruvísi aðferð til að opna og loka kassanum til að nýta tvívíddar hönnunina til hið mesta. Hönnunin sem að við notuðum er flipi sem að opnar og lokar kassanum með því að nota mikið af litlum línum.
+## Verkferli
+Hönunin er þannig að við byrjuðum á því að láta ferhyrning á vinnusvæðið og notum síðan 
