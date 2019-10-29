@@ -11,6 +11,7 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 ![hallo](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling_kassa.PNG?raw=true)
 ### Mæling loks Arduino kassans
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
-###  Kláraður Arduino kassi og lok
+### Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
-![](https://github.com/SiggiMatti/VERK1VS/blob/master/Cool%20Kieran-Habbi%20(3).stl)
+**Linkur til að niðurhala Arduino kassanum mínum**
+https://github.com/SiggiMatti/VERK1VS/blob/master/Cool%20Kieran-Habbi%20(3).stl
