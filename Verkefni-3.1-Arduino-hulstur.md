@@ -16,4 +16,3 @@ Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit é
 
 **Linkur til að sjá Arduino kassann minn í 3D**
 https://github.com/SiggiMatti/VERK1VS/blob/master/Cool%20Kieran-Habbi%20(3).stl
-https://blob/master/Cool%20Kieran-Habbi%20(3).stl
