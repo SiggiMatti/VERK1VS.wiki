@@ -7,9 +7,9 @@ Helstu vandamál og áskoranir sem ég þurfti að leysa var að mæla allt svo 
 ### Verkferli kassans
 Verkferlið var ekki mjög flókið þegar það tengdist því hvaða forrit ég mundi nota til að hanna kassan því að ég notaði bara Tinkercad fyrir allar mælingar sem er mjög þæginlegt og Tinkercad hefur líka Arduino sem að maður getur borið kassann  manns saman við sem að hjálpaði mér mjög mikið. Að finna forrit var létt en þegar það kom að mæla allt og passa að allt passaði þá varð það aðeins erfiðara en það var sagt okkur allar mælingar sem við þurftum að vita svo ég þurfti bara að vinna út frá þeim sem að tók samt dágóðan tíma.
 ### Mælingar Arduino kassans
-# Mæling Arduino Kassans
+## Mæling Arduino Kassans
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling_kassa.PNG?raw=true)
-# Mæling loks Arduino kassans
+## Mæling loks Arduino kassans
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/m%C3%A6ling.loks.PNG?raw=true)
-# Kláraður Arduino kassi og lok
+## Kláraður Arduino kassi og lok
 ![](https://github.com/SiggiMatti/VERK1VS/blob/master/Tilbuin_honnun.PNG?raw=true)
