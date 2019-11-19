@@ -2,3 +2,4 @@
 
 * [Verkefni 3.1 - Arduino Hulstur](https://github.com/SiggiMatti/VERK1VS/wiki/Verkefni-3.1-Arduino-hulstur)
 * [Verkefni 3.2 - Geymslukassi](https://github.com/SiggiMatti/VERK1VS/wiki/Verkefni-3.2-Geymslukassi)
+* [Verkefni 6]()
