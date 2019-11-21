@@ -1,7 +1,7 @@
 5.1 **Pushbutton (Digital Input)**
 1. Ef þú lætur viðnámið í 5V þá er alltaf kveikt á ljósinu nema ef þú heldur inni takkanum, þá slökknar á því.
 2. Pinni tvö þarf að vera tengdur við jörð því annars væri allt öfugt, þá væri kveikt á ljósinu þangað til að maður ýtir á takkann.
-3. Kóðinn breyttur er sýndur í skjalinu [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/potentiometer_analog_input_1/potentiometer_analog_input_1.ino) 
+3. Kóðinn breyttur er sýndur í skjalinu [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/potentiometer_analog_input_1/potentiometer_analog_input_1.ino)  
 [Verkefnið í virkni hér](https://github.com/SiggiMatti/VERK1VS/blob/master/Pushbutton.MOV)
 
 5.2 **Potentiometer (Analog Input)**
