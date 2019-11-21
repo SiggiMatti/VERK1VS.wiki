@@ -20,8 +20,9 @@
 1. 
 
 5.6 **Project 5: Mood Cue (servo motor)**
-1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eypileggst það.
+1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem 
 2. Servo motor er sérstök tegund af mótor sem að fer ekki í heilan hring en getur snúið sér á sérstakan stað og verið kyrr þar.
 
-5.7 **Project 6: Light Theremin (hátalari og ljósviðnám) **
-1. 
+5.7 **Project 6: Light Theremin (hátalari og ljósviðnám)**
+1. Verkhlutfall er brot af tíðni
+2. Frequency er mælt með Hertz með því að mæla fjölda "alda" sem að koma hjá á hverri sekúndu til dæmis ef að ein sjóalda kæmi á hálfri sekúndu þá er það 2 öldur á sekúndu.
