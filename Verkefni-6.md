@@ -1,7 +1,7 @@
 5.1 **Pushbutton (Digital Input)**
 1. Ef þú lætur viðnámið í 5V þá er alltaf kveikt á ljósinu nema ef þú heldur inni takkanum, þá slokknar á því.
 2. Pinni tvö þarf að vera tengdyr við jörð því annars væri allt öfugt þá væri kveikt á ljósinu þangað til að maður ýtir á takkann.
-3. Kóðinn breyttur er sýndur í vídjóinu sem ég skila inn á innu.
+3. Kóðinn breyttur er sýndur í skjalinu hér
 
 5.2 **Potentiometer (Analog Input)**
 1. ADC stendur fyrir analog digital converter tekur gildi frá analog pinna á milli 0V og 5V og breytir því í digital merki sem að eru tölur frá 0-1023. ADC notar voltin frá analog til að reikna út digital gildin á milli 0-1023.
