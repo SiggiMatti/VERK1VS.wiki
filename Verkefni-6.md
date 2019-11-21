@@ -25,5 +25,5 @@
 2. Servo motor er sérstök tegund af mótor sem að fer ekki í heilan hring en getur snúið sér á sérstakan stað og verið kyrr þar eins lengi og maður vill.
 
 5.7 **Project 6: Light Theremin (hátalari og ljósviðnám)**
-1. Verkhlutfall er brot af einu tímabili sem að merki eða kerfi er í gangi.
+1. Verkhlutfall er brot af einu tímabili í merki eða kerfi sem er í gangi.
 2. Frequency er mælt með Hertz með því að mæla fjölda "alda" sem að koma hjá á hverri sekúndu til dæmis ef að ein sjóalda kæmi á hálfri sekúndu þá er það 2 öldur á sekúndu.
