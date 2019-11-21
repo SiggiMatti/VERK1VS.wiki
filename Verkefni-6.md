@@ -17,12 +17,12 @@
 1. Við byrjum á analog write til að breyta ljósstyrknum á LEDinu síðan segjum við 9 til að segja við hvaða pinna LEDið er tengt við. Við notum síðan map til að segja hvaða sensor við viljum skoða og svo breytum við tölunum frá 0-1023 til talna á bilinu 0 og 255 til að stjórna ljósstyrk LEDsins.
 
 5.5 **Ultrasonic Distance Sensor**
-1. 
+1. Kóðinn breyttur svo að hann mælir bara cm [hér]()
 
 5.6 **Project 5: Mood Cue (servo motor)**
 1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem 
-2. Servo motor er sérstök tegund af mótor sem að fer ekki í heilan hring en getur snúið sér á sérstakan stað og verið kyrr þar.
+2. Servo motor er sérstök tegund af mótor sem að fer ekki í heilan hring en getur snúið sér á sérstakan stað og verið kyrr þar eins lengi og maður vill.
 
 5.7 **Project 6: Light Theremin (hátalari og ljósviðnám)**
-1. Verkhlutfall er brot af tíðni
+1. Verkhlutfall er brot af einu tímabili sem að merki eða kerfi er í gangi.
 2. Frequency er mælt með Hertz með því að mæla fjölda "alda" sem að koma hjá á hverri sekúndu til dæmis ef að ein sjóalda kæmi á hálfri sekúndu þá er það 2 öldur á sekúndu.
