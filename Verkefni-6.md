@@ -1,6 +1,6 @@
 5.1 **Pushbutton (Digital Input)**
-1. Ef þú lætur viðnámið í 5V þá er alltaf kveikt á ljósinu nema ef þú heldur inni takkanum, þá slokknar á því.
-2. Pinni tvö þarf að vera tengdyr við jörð því annars væri allt öfugt þá væri kveikt á ljósinu þangað til að maður ýtir á takkann.
+1. Ef þú lætur viðnámið í 5V þá er alltaf kveikt á ljósinu nema ef þú heldur inni takkanum, þá slökknar á því.
+2. Pinni tvö þarf að vera tengdur við jörð því annars væri allt öfugt, þá væri kveikt á ljósinu þangað til að maður ýtir á takkann.
 3. Kóðinn breyttur er sýndur í skjalinu hér
 
 5.2 **Potentiometer (Analog Input)**
