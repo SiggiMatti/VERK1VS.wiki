@@ -2,11 +2,12 @@
 1. Ef þú lætur viðnámið í 5V þá er alltaf kveikt á ljósinu nema ef þú heldur inni takkanum, þá slökknar á því.
 2. Pinni tvö þarf að vera tengdur við jörð því annars væri allt öfugt, þá væri kveikt á ljósinu þangað til að maður ýtir á takkann.
 3. Kóðinn breyttur er sýndur í skjalinu [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/potentiometer_analog_input_1/potentiometer_analog_input_1.ino)  
-[Verkefnið í virkni hér](https://github.com/SiggiMatti/VERK1VS/blob/master/Pushbutton.MOV)
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/Pushbutton.MOV)
 
 5.2 **Potentiometer (Analog Input)**
 1. ADC stendur fyrir analog digital converter tekur gildi frá analog pinna á milli 0V og 5V og breytir því í digital merki sem að eru tölur frá 0-1023. ADC notar voltin frá analog til að reikna út digital gildin á milli 0-1023.
-2. 
+2. Blabla  
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/Potentiometer.MOV)
 
 5.3 **Using the Serial monitor**
 1. Baud merkir hversu hratt upplýsingar eru færðar og 9600 baud þýðir að serial portið getur fært 9600 bita á hverri sekúndu. Einn baud er einn biti. Ef þú breytir gildinu þá ertu bara að minnka hversu hratt upplýsingar eru færðar.
