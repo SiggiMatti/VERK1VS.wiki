@@ -14,12 +14,12 @@
 1. Baud merkir hversu hratt upplýsingar eru færðar og 9600 baud þýðir að serial portið getur fært 9600 bita á hverri sekúndu. Einn baud er einn biti. Ef þú breytir gildinu þá ertu bara að minnka hversu hratt upplýsingar eru færðar.
 
 5.4 **Photoresistor (Analog Input)**
-1. Við byrjum á analog write til að breyta ljósstyrknum á LEDinu síðan segjum við 9 til að segja við hvaða pinna LEDið er tengt við. Við notum síðan map til að segja hvaða sensor við viljum skoða og svo breytum við tölunum frá 0-1023 til talna á bilinu 0 og 255 til að stjórna ljósstyrk LEDsins.
+1. Við byrjum á analog write til að geta breytt ljósstyrknum á LEDinu síðan segjum við 9 til að segja við hvaða pinna LEDið er tengt við. Við notum síðan map til að segja hvaða sensor við viljum skoða og svo breytum við tölunum frá 0-1023 til talna á bilinu 0 og 255 til að stjórna ljósstyrk LEDsins.
 
 5.5 **Ultrasonic Distance Sensor**
 1. Kóðinn breyttur svo að hann mælir bara cm [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic_distance_sensor1/ultrasonic_distance_sensor1.ino)
 2. Timeout fallið merkir fjölda míkrósekúnda sem að er beðið þangað til að púlsinn byrjar, sjálfgefna timeoutið er 1 nema maður breytir því.  
-[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic.MOV) (Ljósin voru ekki alveg að virka en ég fór samt yfir allar tengingar og kóðann hjá Jakubi sem að þetta virkaði hjá en það var ekkert að hjá mér)
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic.MOV)
 
 5.6 **Project 5: Mood Cue (servo motor)**
 1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem þarf að ber að varast að þú notar réttan rafþétti því að ef að þú notar ekki réttan gæti það ekki virkað sem þú ert að gera eða eitthvað gæti eypileggst því þú ert ekki með nógu sterkan rafþéttir.
