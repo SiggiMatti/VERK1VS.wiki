@@ -6,7 +6,7 @@
 
 5.2 **Potentiometer (Analog Input)**
 1. ADC stendur fyrir analog digital converter tekur gildi frá analog pinna á milli 0V og 5V og breytir því í digital merki sem að eru tölur frá 0-1023. ADC notar voltin frá analog til að reikna út digital gildin á milli 0-1023.
-2. Ef að það er tengt eitthvað í analog pinna er oftast ö-1023 stöður en ef þú tengir digital pinna eru bara tvær stöður.
+2. Ef að það er tengt eitthvað í analog pinna er oftast ö-1023 stöður en ef þú tengir digital pinna eru bara tvær stöður.  
 [Kóðinn fyrir verkefnið](https://github.com/SiggiMatti/VERK1VS/blob/master/potentiometer_analog_input_1/potentiometer_analog_input_1.ino)  
 [Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/Potentiometer.MOV)
 
@@ -19,12 +19,12 @@
 5.5 **Ultrasonic Distance Sensor**
 1. Kóðinn breyttur svo að hann mælir bara cm [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic_distance_sensor1/ultrasonic_distance_sensor1.ino)
 2. Timeout fallið merkir fjölda míkrósekúnda sem að er beðið þangað til að púlsinn byrjar, sjálfgefna timeoutið er 1 nema maður breytir því.  
-[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic.MOV)(Ljósin voru ekki alveg að virka en ég fór samt yfir allar tengingar og kóðann hjá Jakubi sem að þetta virkaði hjá en það var ekkert að hjá mér)
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic.MOV) (Ljósin voru ekki alveg að virka en ég fór samt yfir allar tengingar og kóðann hjá Jakubi sem að þetta virkaði hjá en það var ekkert að hjá mér)
 
 5.6 **Project 5: Mood Cue (servo motor)**
-1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem 
+1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem þarf að ber að varast að þú notar réttan rafþétti því að ef að þú notar ekki réttan gæti það ekki virkað sem þú ert að gera eða eitthvað gæti eypileggst því þú ert ekki með nógu sterkan rafþéttir.
 2. Servo motor er sérstök tegund af mótor sem að fer ekki í heilan hring en getur snúið sér á sérstakan stað og verið kyrr þar eins lengi og maður vill.
 
 5.7 **Project 6: Light Theremin (hátalari og ljósviðnám)**
-1. Verkhlutfall er brot af einu tímabili í merki eða kerfi sem er í gangi.
-2. Frequency er mælt með Hertz með því að mæla fjölda "alda" sem að koma hjá á hverri sekúndu til dæmis ef að ein sjóalda kæmi á hálfri sekúndu þá er það 2 öldur á sekúndu.
+1. Verkhlutfall er brot af einu tímabili í merki eða kerfi sem er virkt.
+2. Frequency er mælt með Hertz með því að mæla fjölda "alda" sem að koma hjá á hverri sekúndu til dæmis ef að ein sjóalda kæmi á hálfri sekúndu þá er það 2 öldur á sekúndu eða 2 Hertz.
