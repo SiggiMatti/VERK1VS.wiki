@@ -13,7 +13,7 @@
 5.3 **Using the Serial monitor**
 1. Baud merkir hversu hratt upplýsingar eru færðar og 9600 baud þýðir að serial portið getur fært 9600 bita á hverri sekúndu. Einn baud er einn biti. Ef þú breytir gildinu þá ertu bara að minnka hversu hratt upplýsingar eru færðar.  
 [Kóðinn fyrir verkefnið](https://github.com/SiggiMatti/VERK1VS/tree/master/using_the_serial_monitor2)  
-[Verkefnið í virkni]()
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/serial_monitor.MOV)
 
 5.4 **Photoresistor (Analog Input)**
 1. Við byrjum á analog write til að geta breytt ljósstyrknum á LEDinu síðan segjum við 9 til að segja við hvaða pinna LEDið er tengt við. Við notum síðan map til að segja hvaða sensor við viljum skoða og svo breytum við tölunum frá 0-1023 til talna á bilinu 0 og 255 til að stjórna ljósstyrk LEDsins.
