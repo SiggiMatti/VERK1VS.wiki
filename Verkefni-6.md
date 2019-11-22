@@ -6,7 +6,7 @@
 
 5.2 **Potentiometer (Analog Input)**
 1. ADC stendur fyrir analog digital converter tekur gildi frá analog pinna á milli 0V og 5V og breytir því í digital merki sem að eru tölur frá 0-1023. ADC notar voltin frá analog til að reikna út digital gildin á milli 0-1023.
-2. Blabla  
+2. Ef að það er tengt eitthvað í analog pinna er oftast ö-1023 stöður en ef þú tengir digital pinna eru bara tvær stöður.
 [Kóðinn fyrir verkefnið](https://github.com/SiggiMatti/VERK1VS/blob/master/potentiometer_analog_input_1/potentiometer_analog_input_1.ino)  
 [Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/Potentiometer.MOV)
 
