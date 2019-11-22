@@ -18,7 +18,8 @@
 
 5.5 **Ultrasonic Distance Sensor**
 1. Kóðinn breyttur svo að hann mælir bara cm [hér](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic_distance_sensor1/ultrasonic_distance_sensor1.ino)
-2. Timeout fallið merkir fjölda míkrósekúnda sem að er beðið þangað til að púlsinn byrjar, sjálfgefna timeoutið er 1 nema maður breytir því.
+2. Timeout fallið merkir fjölda míkrósekúnda sem að er beðið þangað til að púlsinn byrjar, sjálfgefna timeoutið er 1 nema maður breytir því.  
+[Verkefnið í virkni](https://github.com/SiggiMatti/VERK1VS/blob/master/ultrasonic.MOV)(Ljósin voru ekki alveg að virka en ég fór samt yfir allar tengingar og kóðann hjá Jakubi sem að þetta virkaði hjá en það var ekkert að hjá mér)
 
 5.6 **Project 5: Mood Cue (servo motor)**
 1. Það þarf að nota rafþétti því að hann minnkar strauminn því að ef að það er allt of mikill straumur að fara í gegnum t.d. LED þá eyðileggst það. Það sem 
